@@ -23,6 +23,15 @@ Please use our coding style guidelines, as described in [CJSCommonPlatform/style
 
 6. Update the [Release Notes](https://github.com/CJSCommonPlatform/microservice_framework/releases) by copying the information from the [CHANGELOG.md](https://github.com/CJSCommonPlatform/microservice_framework/blob/master/CHANGELOG.md), see the previous release notes for desired format.
 
+The release command does 5 things:
+
+* Updates the maven version of the project to `<release.version>`
+* Commits the result with the message `'Update to <release.version> for release'`
+* Creates a new tag in the release version format of this code
+* Updates the maven version to `<next.version>-SNAPSHOT`
+* Commits the result with the message `'Update to <next.version>-SNAPSHOT for development'`
+
+Once you `'push --tags'` the new tag is pushed to github, which starts a build that tag on Travis, and, as the tag is in the correct format, pushes the new artifacts to bintray
 
 ### Release Command Script
 
