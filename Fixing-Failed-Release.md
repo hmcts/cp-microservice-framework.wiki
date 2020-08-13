@@ -15,3 +15,4 @@ _NB: In order to re-run a failed release you need to make sure you can log in to
 
 ### 3: Re-run the release
 * If you did not run the original release from your machine there is nothing to do. Just follow the original release steps [here](https://github.com/CJSCommonPlatform/microservice-framework/wiki/Release-Process)
+* If you did run the original release then all you need to do is, in the root of the project run 'git push --tags'. This will push the tag back to GitHub and fire the release process again
