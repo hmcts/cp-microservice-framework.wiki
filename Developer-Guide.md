@@ -38,14 +38,11 @@ To run:
         echo "Usage: release <release.version> <next.version>"
         exit 1
     fi
-    
     MAGENTA=$(tput setaf 5)
     CYAN=$(tput setaf 6)
     RED='\033[0;31m'
     NO_COLOUR='\033[0m'
-    
     command="mvn versions:set -DnewVersion=$1 versions:commit && git commit . -m 'Update to $1 for release' && git tag -a release-$1 -m 'Release $1' && mvn versions:set -DnewVersion=$2-SNAPSHOT versions:commit && git commit . -m 'Update to $2-SNAPSHOT for development'"
-    
     echo
     printf "${CYAN}Release version:\t${MAGENTA}$1${NO_COLOUR}\n"
     printf "${CYAN}Next version:\t\t${MAGENTA}$2-SNAPSHOT${NO_COLOUR}\n"
@@ -54,10 +51,8 @@ To run:
     printf "${RED}$command${NO_COLOUR}\n"
     echo
     read -p "Execute this command [y/n]? " -n 1 -r
-    echo  
-      
+    echo    
     if [[ $REPLY =~ ^[Yy]$ ]]
     then
         eval $command
     fi
-
