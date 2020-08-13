@@ -9,3 +9,4 @@
   * [[File Upload Generation|Multipart-File-Upload-Endpoint-Generation]]
 * [[Developer Guide|Developer-Guide]]
   * [[Release Process|Release-Process]]
+  * [[Fixing a Failed Release|Fixing-Failed-Release]]
