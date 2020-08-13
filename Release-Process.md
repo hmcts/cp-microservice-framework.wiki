@@ -17,6 +17,7 @@
 
 6. Update the [Release Notes](https://github.com/CJSCommonPlatform/microservice_framework/releases) by copying the information from the [CHANGELOG.md](https://github.com/CJSCommonPlatform/microservice_framework/blob/master/CHANGELOG.md), see the previous release notes for desired format.
 
+### The theory
 The release command does 5 things:
 
 * Updates the maven version of the project to `<release.version>`
