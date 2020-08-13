@@ -8,3 +8,4 @@
   * [[Pojo Envelopes Usage|Pojo Envelopes Usage]]
   * [[File Upload Generation|Multipart-File-Upload-Endpoint-Generation]]
 * [[Developer Guide|Developer-Guide]]
+  * [[Release Process|Release-Process]]
