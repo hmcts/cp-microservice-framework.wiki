@@ -1,3 +1,1 @@
-
-
-sdfsd
+_NB: In order to re-run a failed release you need to make sure you can log in to Travis and Bintray using your github credentials. If you do not have the required permissions, please ask one of the owners to give them to you_
