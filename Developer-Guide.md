@@ -31,7 +31,7 @@ The release command does 5 things:
 * Updates the maven version to `<next.version>-SNAPSHOT`
 * Commits the result with the message `'Update to <next.version>-SNAPSHOT for development'`
 
-Once you `'push --tags'` the new tag is pushed to github, which starts a build that tag on [Travis](https://travis-ci.org/github/CJSCommonPlatform), and, as the tag is in the correct format, pushes the new artifacts to [Bintray](https://bintray.com/cjscommonplatform)
+Once you `'push --tags'` the new tag is pushed to github, which starts a build of that tag on [Travis](https://travis-ci.org/github/CJSCommonPlatform), and, as the tag is in the correct format, pushes the new artifacts to [Bintray](https://bintray.com/cjscommonplatform)
 
 ### Release Command Script
 
