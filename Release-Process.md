@@ -27,7 +27,7 @@ The release command does 5 things:
 
 Once you `'push --tags'` the new tag is pushed to github, which starts a build of that tag on [Travis](https://travis-ci.org/github/CJSCommonPlatform), and, as the tag is in the correct format, pushes the new artifacts to [Bintray](https://bintray.com/cjscommonplatform)
 
-Once the tags are pushed you can follow the progress of the build by going to the [ framework branches pages of Travis](https://travis-ci.org/github/CJSCommonPlatform/microservice-framework/branches) and selecting the version you just released.
+Once the tags are pushed you can follow the progress of the build by going to the [Framework branches page of Travis](https://travis-ci.org/github/CJSCommonPlatform/microservice-framework/branches) and selecting the version you just released.
 
 ### Release Command Script
 
